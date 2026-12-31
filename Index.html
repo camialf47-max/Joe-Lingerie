@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JOE LINGERIE — Catálogo Oficial</title>
+  <meta name="description" content="Lencería artesanal diseñada para resaltar tu esencia. Conjuntos de encaje, bralettes, tangas y pantis." />
+  <meta property="og:title" content="JOE LINGERIE — Catálogo Oficial" />
+  <meta property="og:description" content="Descubre nuestras líneas Atelier Encaje y Sweet & Rib. Pedidos directos por WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #FAF6F0;
+      --bg-ivory: #FFFDF9;
+      --bg-blush: #F2E6DF;
+      --espresso: #2C1E1A;
+      --espresso-soft: #5A4640;
+      --burgundy: #6B1D2C;
+      --burgundy-dark: #4F131F;
+      --gold: #C5A059;
+      --border: #E5D9CE;
+      --shadow: 0 12px 32px rgba(44, 30, 26, 0.08);
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--espresso);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .brand-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    /* Logo con corazoncitos sobre las 'i' */
+    .brand-logo {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 0.35rem;
+      text-decoration: none;
+      color: var(--espresso);
+      font-size: 1.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      user-select: none;
+    }
+
+    .brand-logo .heart-i {
+      position: relative;
+      display: inline-block;
+    }
+
+    .brand-logo .heart-i::before {
+      content: '♡';
+      position: absolute;
+      top: -0.52em;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 0.58em;
+      color: var(--burgundy);
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      letter-spacing: 0;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 246, 240, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    nav {
+      display: flex;
+      gap: 1.75rem;
+      align-items: center;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--espresso-soft);
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--burgundy);
+    }
+
+    .cart-btn {
+      background: var(--espresso);
+      color: var(--bg-ivory);
+      border: none;
+      padding: 0.6rem 1.1rem;
+      border-radius: 999px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    .cart-btn:hover {
+      background: var(--burgundy);
+      transform: translateY(-1px);
+    }
+
+    .cart-count {
+      background: var(--gold);
+      color: var(--espresso);
+      font-size: 0.72rem;
+      font-weight: 700;
+      min-width: 20px;
+      height: 20px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 5px;
+    }
+
+    /* Hero */
+    .hero {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 4.5rem 1.5rem 3.5rem;
+      text-align: center;
+    }
+
+    .hero-eyebrow {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      color: var(--burgundy);
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.4rem, 5.5vw, 4.2rem);
+      line-height: 1.08;
+      color: var(--espresso);
+      margin-bottom: 1.25rem;
+      font-weight: 500;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--burgundy);
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 0 auto 2rem;
+      color: var(--espresso-soft);
+      font-size: 1.02rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: var(--burgundy);
+      color: var(--bg-ivory);
+      text-decoration: none;
+      padding: 0.85rem 1.8rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: background 0.2s;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      background: var(--burgundy-dark);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--espresso);
+      text-decoration: none;
+      padding: 0.85rem 1.8rem;
+      border-radius: 999px;
+      border: 1px solid var(--espresso);
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.2s;
+    }
+
+    .btn-outline:hover {
+      background: var(--espresso);
+      color: var(--bg-ivory);
+    }
+
+    /* Catalog Section */
+    .section {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 3.5rem 1.5rem;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.9rem, 3.5vw, 2.75rem);
+      margin-bottom: 0.5rem;
+    }
+
+    .section-header p {
+      color: var(--espresso-soft);
+      font-size: 0.95rem;
+    }
+
+    /* Filters */
+    .filters {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .filter-btn {
+      background: var(--bg-ivory);
+      color: var(--espresso-soft);
+      border: 1px solid var(--border);
+      padding: 0.55rem 1.2rem;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--burgundy);
+      color: var(--burgundy);
+    }
+
+    .filter-btn.active {
+      background: var(--espresso);
+      color: var(--bg-ivory);
+      border-color: var(--espresso);
+    }
+
+    /* Product Grid */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .card {
+      background: var(--bg-ivory);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+    }
+
+    .card-media {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      background: linear-gradient(145deg, var(--bg-blush), #E9DBD2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .badge {
+      position: absolute;
+      top: 0.85rem;
+      left: 0.85rem;
+      background: rgba(255, 253, 249, 0.92);
+      color: var(--burgundy);
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.3rem 0.65rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+
+    .card-body {
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 0.6rem;
+    }
+
+    .card-line {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .card-title {
+      font-size: 1.35rem;
+      color: var(--espresso);
+      line-height: 1.2;
+    }
+
+    .card-desc {
+      font-size: 0.85rem;
+      color: var(--espresso-soft);
+      flex: 1;
+    }
+
+    .card-price {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--burgundy);
+      margin-top: 0.25rem;
+    }
+
+    .size-selector {
+      display: flex;
+      gap: 0.4rem;
+      margin: 0.35rem 0;
+    }
+
+    .size-pill {
+      border: 1px solid var(--border);
+      background: var(--bg-cream);
+      color: var(--espresso-soft);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.32rem 0.6rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .size-pill.active {
+      background: var(--espresso);
+      color: var(--bg-ivory);
+      border-color: var(--espresso);
+    }
+
+    .add-btn {
+      margin-top: 0.5rem;
+      width: 100%;
+      background: var(--espresso);
+      color: var(--bg-ivory);
+      border: none;
+      padding: 0.75rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .add-btn:hover {
+      background: var(--burgundy);
+    }
+
+    /* Info / Size Guide */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .info-card {
+      background: var(--bg-ivory);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+    }
+
+    .info-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: var(--burgundy);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.86rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.6rem 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      font-weight: 600;
+      color: var(--espresso);
+    }
+
+    td {
+      color: var(--espresso-soft);
+    }
+
+    .care-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      font-size: 0.9rem;
+      color: var(--espresso-soft);
+    }
+
+    .care-list li::before {
+      content: '✦ ';
+      color: var(--gold);
+      margin-right: 0.3rem;
+    }
+
+    /* Cart Drawer */
+    .cart-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(44, 30, 26, 0.45);
+      z-index: 50;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s;
+    }
+
+    .cart-overlay.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .cart-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: min(400px, 92vw);
+      height: 100%;
+      background: var(--bg-ivory);
+      z-index: 60;
+      transform: translateX(100%);
+      transition: transform 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      box-shadow: -12px 0 36px rgba(44, 30, 26, 0.15);
+    }
+
+    .cart-drawer.open {
+      transform: translateX(0);
+    }
+
+    .cart-header {
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .cart-header h3 {
+      font-size: 1.5rem;
+    }
+
+    .close-btn {
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--espresso);
+    }
+
+    .cart-items {
+      flex: 1;
+      overflow-y: auto;
+      padding: 1.25rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cart-item-info h4 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 0.15rem;
+    }
+
+    .cart-item-info span {
+      font-size: 0.8rem;
+      color: var(--espresso-soft);
+    }
+
+    .qty-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      margin-top: 0.35rem;
+    }
+
+    .qty-btn {
+      width: 24px;
+      height: 24px;
+      border: 1px solid var(--border);
+      background: var(--bg-cream);
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .remove-btn {
+      background: none;
+      border: none;
+      color: var(--burgundy);
+      font-size: 0.78rem;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    .cart-footer {
+      padding: 1.25rem 1.5rem;
+      border-top: 1px solid var(--border);
+      background: var(--bg-cream);
+    }
+
+    .cart-total {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 600;
+      font-size: 1.05rem;
+      margin-bottom: 1rem;
+    }
+
+    .wa-btn {
+      width: 100%;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+      background: #1F7A4D;
+      color: #fff;
+      text-decoration: none;
+      border: none;
+      padding: 0.85rem;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .wa-btn:hover {
+      background: #175E3B;
+    }
+
+    .empty-msg {
+      text-align: center;
+      color: var(--espresso-soft);
+      font-size: 0.92rem;
+      margin-top: 2rem;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      color: var(--espresso-soft);
+      font-size: 0.85rem;
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 680px) {
+      nav {
+        display: none;
+      }
+      .brand-logo {
+        font-size: 1.35rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand-logo" aria-label="Joe Lingerie">
+        JOE L<span class="heart-i">I</span>NGER<span class="heart-i">I</span>E
+      </a>
+      <nav>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#tallas">Guía de tallas</a>
+        <a href="#cuidados">Cuidados</a>
+      </nav>
+      <button class="cart-btn" id="openCartBtn" aria-label="Abrir bolsa de pedidos">
+        Bolsa <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <p class="hero-eyebrow">Confección artesanal · Colombia</p>
+    <h1>Delicadeza y <em>actitud</em> en cada prenda</h1>
+    <p>Descubre nuestras colecciones <strong>Atelier Encaje</strong> y <strong>Sweet &amp; Rib</strong>: bralettes, tangas y pantis confeccionados con tiras regulables y herrajes dorados.</p>
+    <div class="hero-actions">
+      <a href="#catalogo" class="btn-primary">Ver catálogo</a>
+      <a href="#tallas" class="btn-outline">Guía de tallas</a>
+    </div>
+  </section>
+
+  <section class="section" id="catalogo">
+    <div class="section-header">
+      <h2>Nuestras Colecciones</h2>
+      <p>Elige tu talla, arma tu bolsa y envía tu pedido directo por WhatsApp.</p>
+    </div>
+
+    <div class="filters" id="filters">
+      <button class="filter-btn active" data-filter="todos">Todos</button>
+      <button class="filter-btn" data-filter="atelier">Atelier Encaje</button>
+      <button class="filter-btn" data-filter="sweet">Sweet &amp; Rib</button>
+      <button class="filter-btn" data-filter="conjuntos">Conjuntos</button>
+      <button class="filter-btn" data-filter="inferiores">Tangas &amp; Pantis</button>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <section class="section" id="tallas">
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Guía de Tallas</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Talla</th>
+              <th>Busto (cm)</th>
+              <th>Cadera (cm)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>XS</td><td>80 – 84</td><td>86 – 90</td></tr>
+            <tr><td>S</td><td>85 – 89</td><td>91 – 95</td></tr>
+            <tr><td>M</td><td>90 – 94</td><td>96 – 100</td></tr>
+            <tr><td>L</td><td>95 – 100</td><td>101 – 106</td></tr>
+            <tr><td>XL</td><td>101 – 107</td><td>107 – 113</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="info-card" id="cuidados">
+        <h3>Cuidados &amp; Cambios</h3>
+        <ul class="care-list">
+          <li>Lavar a mano con agua fría y jabón suave.</li>
+          <li>No usar blanqueador ni secadora para proteger el encaje y los herrajes.</li>
+          <li>Secar a la sombra sobre una superficie plana.</li>
+          <li>Por razones de higiene, las prendas íntimas no tienen cambio (verifica tu talla antes de confirmar).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>JOE LINGERIE</strong> · Hecho con amor · Pedidos y atención personalizada por WhatsApp</p>
+  </footer>
+
+  <!-- Carrito lateral -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Bolsa de compras">
+    <div class="cart-header">
+      <h3>Tu Bolsa</h3>
+      <button class="close-btn" id="closeCartBtn" aria-label="Cerrar">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="empty-msg">Tu bolsa está vacía. Agrega prendas del catálogo para armar tu pedido.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Subtotal</span>
+        <span id="cartTotal">$0 COP</span>
+      </div>
+      <a href="#" target="_blank" rel="noopener" class="wa-btn" id="whatsappBtn">
+        Enviar pedido por WhatsApp
+      </a>
+    </div>
+  </aside>
+
+  <script>
+    // IMPORTANTE: Cambia este número por el WhatsApp real de ventas (indicativo 57 + número sin espacios)
+    const WHATSAPP_NUMBER = "573238665758";
+
+    // IMPORTANTE: Cuando subas tus fotos reales en una carpeta "img/", cambia la propiedad "img" por "img/nombre-foto.jpg"
+    const PRODUCTS = [
+      {
+        id: "encaje-blanco-set",
+        name: "Conjunto Encaje Blanco",
+        line: "Atelier Encaje",
+        category: ["atelier", "conjuntos"],
+        price: 75000,
+        badge: "Favorito",
+        desc: "Bralette en encaje floral blanco con tiras regulables y herrajes dorados + tanga a juego.",
+        color: "#F3EAE4",
+        accent: "#6B1D2C",
+        img: "img/conjunto-encaje-blanco.jpeg" // Ejemplo: "img/conjunto-encaje-blanco.jpg"
+      },
+      {
+        id: "cerezas-sweet-set",
+        name: "Conjunto Cerezas Sweet",
+        line: "Sweet & Rib",
+        category: ["sweet", "conjuntos"],
+        price: 62000,
+        badge: "Nuevo",
+        desc: "Rib acanalado crema con estampado de cerezas rojas, ribete blanco y tirantes ajustables.",
+        color: "#FAF0E6",
+        accent: "#B12A39",
+        img: "img/cereza-sweet-set.jpeg"
+      },
+      {
+        id: "tanga-corazones",
+        name: "Tanga Corazones Rib",
+        line: "Sweet & Rib",
+        category: ["sweet", "inferiores"],
+        price: 28000,
+        badge: "",
+        desc: "Tela rib con corazones bordados/estampados, sesgo rojo contrastante y argollas doradas.",
+        color: "#F6E7E4",
+        accent: "#A62331",
+        img: "img/tanga-corazones.jpeg"
+      },
+      {
+        id: "tanga-encaje-regulable",
+        name: "Tanga Encaje Regulable",
+        line: "Atelier Encaje",
+        category: ["atelier", "inferiores"],
+        price: 30000,
+        badge: "",
+        desc: "Diseño en encaje blanco con tiras laterales ajustables y herrajes metálicos dorados.",
+        color: "#EFE9E6",
+        accent: "#2C1E1A",
+        img: ""
+      },
+      {
+        id: "bralette-cerezas",
+        name: "Bralette Cerezas",
+        line: "Sweet & Rib",
+        category: ["sweet"],
+        price: 38000,
+        badge: "",
+        desc: "Top suave en tela acanalada estampada con soporte ligero y cargaderas graduables.",
+        color: "#F7EDE6",
+        accent: "#B12A39",
+        img: ""
+      },
+      {
+        id: "combo-noche-burdeos",
+        name: "Conjunto Noche Burdeos",
+        line: "Atelier Encaje",
+        category: ["atelier", "conjuntos"],
+        price: 82000,
+        badge: "Edición especial",
+        desc: "Bralette con tiras cruzadas en escote y panti con detalles de encaje en tono vino.",
+        color: "#4B1C24",
+        accent: "#C5A059",
+        img: ""
+      }
+    ];
+
+    const SIZES = ["XS", "S", "M", "L", "XL"];
+    const selectedSizes = {};
+    let cart = [];
+
+    PRODUCTS.forEach(p => { selectedSizes[p.id] = "M"; });
+
+    const formatCOP = num => "$" + num.toLocaleString("es-CO") + " COP";
+
+    function placeholderSVG(title, bg, accent) {
+      const dark = bg === "#4B1C24";
+      const textColor = dark ? "#FAF6F0" : "#2C1E1A";
+      return `
+        <svg viewBox="0 0 300 400" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+          <rect width="300" height="400" fill="${bg}"/>
+          <circle cx="150" cy="180" r="78" fill="none" stroke="${accent}" stroke-width="1" opacity="0.35"/>
+          <path d="M150 148 C142 135, 122 138, 122 156 C122 174, 150 190, 150 190 C150 190, 178 174, 178 156 C178 138, 158 135, 150 148 Z"
+                fill="none" stroke="${accent}" stroke-width="1.5" opacity="0.8"/>
+          <text x="150" y="232" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="${textColor}" opacity="0.85">${title}</text>
+          <text x="150" y="252" text-anchor="middle" font-family="sans-serif" font-size="10" fill="${textColor}" opacity="0.55">Agrega tu foto en /img</text>
+        </svg>
+      `;
+    }
+
+    function renderProducts(filter = "todos") {
+      const grid = document.getElementById("productGrid");
+      const list = filter === "todos"
+        ? PRODUCTS
+        : PRODUCTS.filter(p => p.category.includes(filter));
+
+      grid.innerHTML = list.map(p => `
+        <article class="card">
+          <div class="card-media">
+            ${p.badge ? `<span class="badge">${p.badge}</span>` : ""}
+            ${p.img
+              ? `<img src="${p.img}" alt="${p.name}" loading="lazy" />`
+              : placeholderSVG(p.name, p.color, p.accent)}
+          </div>
+          <div class="card-body">
+            <span class="card-line">${p.line}</span>
+            <h3 class="card-title">${p.name}</h3>
+            <p class="card-desc">${p.desc}</p>
+            <div class="card-price">${formatCOP(p.price)}</div>
+            <div class="size-selector" data-id="${p.id}">
+              ${SIZES.map(s => `
+                <button type="button" class="size-pill ${selectedSizes[p.id] === s ? "active" : ""}" data-size="${s}">${s}</button>
+              `).join("")}
+            </div>
+            <button type="button" class="add-btn" data-add="${p.id}">Agregar a la bolsa</button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function updateCartUI() {
+      const countEl = document.getElementById("cartCount");
+      const itemsEl = document.getElementById("cartItems");
+      const totalEl = document.getElementById("cartTotal");
+      const waBtn = document.getElementById("whatsappBtn");
+
+      const totalQty = cart.reduce((sum, i) => sum + i.qty, 0);
+      const totalPrice = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
+
+      countEl.textContent = totalQty;
+      totalEl.textContent = formatCOP(totalPrice);
+
+      if (cart.length === 0) {
+        itemsEl.innerHTML = `<p class="empty-msg">Tu bolsa está vacía. Agrega prendas del catálogo para armar tu pedido.</p>`;
+        waBtn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hola, quiero información sobre el catálogo de JOE LINGERIE.")}`;
+        return;
+      }
+
+      itemsEl.innerHTML = cart.map((item, idx) => `
+        <div class="cart-item">
+          <div class="cart-item-info">
+            <h4>${item.name}</h4>
+            <span>Talla: ${item.size} · ${formatCOP(item.price)}</span>
+            <div class="qty-controls">
+              <button class="qty-btn" data-dec="${idx}">-</button>
+              <span>${item.qty}</span>
+              <button class="qty-btn" data-inc="${idx}">+</button>
+            </div>
+          </div>
+          <button class="remove-btn" data-rem="${idx}">Quitar</button>
+        </div>
+      `).join("");
+
+      const lines = cart.map(i => `- ${i.qty}x ${i.name} (Talla ${i.size}) — ${formatCOP(i.price * i.qty)}`);
+      const msg = `Hola, quiero hacer el siguiente pedido en *JOE LINGERIE*:\n\n${lines.join("\n")}\n\n*Total:* ${formatCOP(totalPrice)}`;
+      waBtn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+    }
+
+    // Event listeners
+    document.getElementById("filters").addEventListener("click", e => {
+      if (!e.target.classList.contains("filter-btn")) return;
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      e.target.classList.add("active");
+      renderProducts(e.target.dataset.filter);
+    });
+
+    document.getElementById("productGrid").addEventListener("click", e => {
+      if (e.target.classList.contains("size-pill")) {
+        const container = e.target.closest(".size-selector");
+        const id = container.dataset.id;
+        selectedSizes[id] = e.target.dataset.size;
+        container.querySelectorAll(".size-pill").forEach(b => b.classList.remove("active"));
+        e.target.classList.add("active");
+      }
+      if (e.target.dataset.add) {
+        const prod = PRODUCTS.find(p => p.id === e.target.dataset.add);
+        const size = selectedSizes[prod.id];
+        const existing = cart.find(i => i.id === prod.id && i.size === size);
+        if (existing) existing.qty += 1;
+        else cart.push({ id: prod.id, name: prod.name, price: prod.price, size, qty: 1 });
+        updateCartUI();
+        openCart();
+      }
+    });
+
+    document.getElementById("cartItems").addEventListener("click", e => {
+      if (e.target.dataset.inc !== undefined) {
+        cart[e.target.dataset.inc].qty += 1;
+      } else if (e.target.dataset.dec !== undefined) {
+        const idx = e.target.dataset.dec;
+        if (cart[idx].qty > 1) cart[idx].qty -= 1;
+        else cart.splice(idx, 1);
+      } else if (e.target.dataset.rem !== undefined) {
+        cart.splice(e.target.dataset.rem, 1);
+      }
+      updateCartUI();
+    });
+
+    const overlay = document.getElementById("cartOverlay");
+    const drawer = document.getElementById("cartDrawer");
+    const openCart = () => { overlay.classList.add("open"); drawer.classList.add("open"); };
+    const closeCart = () => { overlay.classList.remove("open"); drawer.classList.remove("open"); };
+
+    document.getElementById("openCartBtn").addEventListener("click", openCart);
+    document.getElementById("closeCartBtn").addEventListener("click", closeCart);
+    overlay.addEventListener("click", closeCart);
+
+    renderProducts();
+    updateCartUI();
+  </script>
+</body>
+</html>
