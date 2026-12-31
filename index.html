@@ -752,6 +752,7 @@
   <script>
     // IMPORTANTE: Cambia este número por el WhatsApp real de ventas (indicativo 57 + número sin espacios)
     const WHATSAPP_NUMBER = "573238665758";
+    const SHEET_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbyuZ0qB_2bBea9cm4SvYUO27wKWy8V973afLrO5iRotIPXYb3jAUgEn8F72AVc4eww3aQ/exec";
 
     // IMPORTANTE: Cuando subas tus fotos reales en una carpeta "img/", cambia la propiedad "img" por "img/nombre-foto.jpg"
     const PRODUCTS = [
@@ -971,6 +972,23 @@
 
     renderProducts();
     updateCartUI();
+    document.getElementById("whatsappBtn").addEventListener("click", function (e) {
+  if (cart.length === 0 || !SHEET_WEBHOOK_URL || SHEET_WEBHOOK_URL.includes("PEGA_AQUI")) return;
+
+  const totalPrice = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
+  const prendasTexto = cart.map(i => `${i.qty}x ${i.name} (${i.size})`).join(", ");
+
+  fetch(SHEET_WEBHOOK_URL, {
+    method: "POST",
+    mode: "no-cors",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      cliente: "Cliente Web",
+      prendas: prendasTexto,
+      total: totalPrice
+    })
+  });
+});
   </script>
 </body>
 </html>
